@@ -1,0 +1,62 @@
+{
+  "dataset": "Telco Customer Churn",
+  "trained_at": "2026-12-10",
+  "random_state": 42,
+  "n_samples": 7043,
+  "n_features": 23,
+  "churn_rate": 0.2653698707936959,
+  "random_forest": {
+    "Accuracy": 0.772888573456352,
+    "Precision": 0.5555555555555556,
+    "Recall": 0.7219251336898396,
+    "F1": 0.627906976744186,
+    "ROC-AUC": 0.8409077992198196
+  },
+  "xgboost": {
+    "Accuracy": 0.7636621717530163,
+    "Precision": 0.5414141414141415,
+    "Recall": 0.7165775401069518,
+    "F1": 0.616800920598389,
+    "ROC-AUC": 0.8341522643312924
+  },
+  "lightgbm": {
+    "Accuracy": 0.765791341376863,
+    "Precision": 0.5433070866141733,
+    "Recall": 0.7379679144385026,
+    "F1": 0.6258503401360545,
+    "ROC-AUC": 0.8353599937998916
+  },
+  "catboost": {
+    "Accuracy": 0.759403832505323,
+    "Precision": 0.5332068311195446,
+    "Recall": 0.7513368983957219,
+    "F1": 0.6237513873473918,
+    "ROC-AUC": 0.8374977395437754
+  },
+  "training_time_sec": {
+    "Random Forest": 1.9192593097686768,
+    "XGBoost": 0.666226863861084,
+    "LightGBM": 0.3201920986175537,
+    "CatBoost": 1.5325119495391846
+  },
+  "best_model": "LightGBM (Optuna)",
+  "best_roc_auc": 0.8465021054535121,
+  "baseline_lgbm_roc_auc": 0.8353599937998916,
+  "gain": 0.011142111653620557,
+  "best_cv_roc_auc": 0.848746631639567,
+  "best_params": {
+    "n_estimators": 350,
+    "num_leaves": 95,
+    "max_depth": 3,
+    "learning_rate": 0.01947558230629543,
+    "subsample": 0.522613644455269,
+    "colsample_bytree": 0.6626651653816322,
+    "min_child_samples": 22,
+    "reg_alpha": 0.01217295809836997,
+    "reg_lambda": 2.0651425578959257
+  },
+  "n_trials": 40,
+  "optuna_time_sec": 51.802515745162964,
+  "worst_client_index": 1090,
+  "worst_client_proba": 0.9533444871248246
+}
