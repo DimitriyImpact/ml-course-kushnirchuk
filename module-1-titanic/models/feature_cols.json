@@ -1,0 +1,14 @@
+[
+  "Pclass",
+  "Sex_Encoded",
+  "Age",
+  "SibSp",
+  "Parch",
+  "Fare",
+  "Family_Size",
+  "Is_Alone",
+  "Age_Group",
+  "Fare_per_Person",
+  "Embarked_Q",
+  "Embarked_S"
+]
