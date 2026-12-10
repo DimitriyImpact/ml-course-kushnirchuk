@@ -30,7 +30,7 @@
     "recall": 0.7391304347826086,
     "f1": 0.7611940298507462,
     "roc_auc": 0.8534914361001318,
-    "training_time_sec": 0.01710987091064453
+    "training_time_sec": 0.0
   },
   "decision_tree": {
     "accuracy": 0.7988826815642458,
@@ -38,7 +38,7 @@
     "recall": 0.6811594202898551,
     "f1": 0.7230769230769231,
     "roc_auc": 0.8042819499341238,
-    "training_time_sec": 0.0
+    "training_time_sec": 0.013875484466552734
   },
   "neural_network": {
     "architecture": [
@@ -52,7 +52,7 @@
     "recall": 0.6666666666666666,
     "f1": 0.736,
     "roc_auc": 0.8455862977602109,
-    "training_time_sec": 0.36399197578430176,
+    "training_time_sec": 0.42658185958862305,
     "epochs": 69,
     "best_validation_score": 0.794392523364486
   },

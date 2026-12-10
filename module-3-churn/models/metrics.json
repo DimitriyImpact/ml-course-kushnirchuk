@@ -34,10 +34,10 @@
     "ROC-AUC": 0.8374977395437754
   },
   "training_time_sec": {
-    "Random Forest": 1.9192593097686768,
-    "XGBoost": 0.666226863861084,
-    "LightGBM": 0.3201920986175537,
-    "CatBoost": 1.5325119495391846
+    "Random Forest": 1.5610144138336182,
+    "XGBoost": 0.536278486251831,
+    "LightGBM": 0.23270392417907715,
+    "CatBoost": 1.0648736953735352
   },
   "best_model": "LightGBM (Optuna)",
   "best_roc_auc": 0.8465021054535121,
@@ -56,7 +56,7 @@
     "reg_lambda": 2.0651425578959257
   },
   "n_trials": 40,
-  "optuna_time_sec": 51.802515745162964,
+  "optuna_time_sec": 43.27337598800659,
   "worst_client_index": 1090,
   "worst_client_proba": 0.9533444871248246
 }
