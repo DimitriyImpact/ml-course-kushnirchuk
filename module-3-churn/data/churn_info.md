@@ -1,4 +1,4 @@
-# Telco Customer Churn — описание датасета
+﻿# Telco Customer Churn — описание датасета
 
 **Источник:** [Kaggle — Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
@@ -93,6 +93,6 @@
 - `Churn`: Yes=1, No=0;
 - 15 категориальных признаков — `LabelEncoder`, словарь сохранён в
   `models/label_encoders.pkl`;
-- `StandardScaler` обучен на 3 числовых признаках и сохранён как артефакт.
+- `StandardScaler` обучен на всех 23 признаках и сохранён как артефакт; деревья обучаются на исходных шкалах.
 
 Итоговый вектор: 23 признака.
